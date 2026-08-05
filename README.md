@@ -39,16 +39,17 @@ local NERO = {
     FlingAll = false, GlitchWalk = false, ChatSpam = false
 }
 
-local C = {
-    bg = Color3.fromRGB(0, 0, 0),         
-    surface = Color3.fromRGB(15, 15, 15),    
-    tabBg = Color3.fromRGB(10, 10, 10),      
-    primary = Color3.fromRGB(255, 100, 0),  
-    text = Color3.fromRGB(255, 255, 255),
-    subtext = Color3.fromRGB(160, 160, 170),
-    premium = Color3.fromRGB(255, 185, 70), 
-    premiumBg = Color3.fromRGB(20, 10, 0)
+local Theme = {
+    bg = Color3.fromRGB(0, 0, 0),
+    surface = Color3.fromRGB(12, 18, 22),
+    tabBg = Color3.fromRGB(8, 12, 15),
+    primary = Color3.fromRGB(0, 240, 255),
+    text = Color3.fromRGB(100, 255, 218),
+    subtext = Color3.fromRGB(140, 175, 185),
+    premium = Color3.fromRGB(100, 255, 218),
+    premiumBg = Color3.fromRGB(0, 20, 25)
 }
+
 
 local GameName = "Universal Sandbox"
 local placeId = game.PlaceId
